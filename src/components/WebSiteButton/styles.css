@@ -1,0 +1,38 @@
+.website-button {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 6px;
+  font-family: inherit;
+  font-weight: bold;
+  text-decoration: none;
+  transition: all 180ms ease;
+  padding: 5px;
+  font-size: small;
+}
+
+.website-button-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 5px;
+  color:#0b8eaf;
+}
+
+.website-button:hover {
+  background: #0b8eaf;
+  color: var(--paper);
+  transform: translateY(-1px);
+  border: 1px bold var(--blue);
+  svg{
+    color: var(--paper);
+  }
+}
+
+.website-button:active {
+  transform: translateY(0);
+}
+
+.website-button:focus-visible {
+  outline: 2px solid var(--paper);
+  outline-offset: 3px;
+}
