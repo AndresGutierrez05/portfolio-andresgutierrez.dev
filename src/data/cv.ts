@@ -352,7 +352,7 @@ es: {
   language: 'IDIOMA',
   introTitleLabel: 'Introducción',
   experienceLabel: 'Experiencia laboral',
-  experienceDetailLabel : 'Experiencia laboral detallada',
+  experienceDetailLabel : 'Experiencia detallada',
   educationLabel: 'Grados y cursos',
   LanguagesLabel : 'Idiomas',
   degreesLabel : 'Grados',

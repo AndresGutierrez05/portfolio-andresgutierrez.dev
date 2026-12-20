@@ -8,7 +8,7 @@
 
 .external-link-title svg {
   flex-shrink: 0;
-  color: #a6b9f5;
+  color: var(--cyan);
 }
 
 
@@ -31,7 +31,7 @@
 }
 
 .external-links-trigger:hover .external-links-trigger-icon {
-  color: var(--paper)fff;
+  color: var(--paper);
 }
 
 
@@ -54,11 +54,11 @@
   width: 100%;
   max-width: 440px;
   padding: 32px;
-  color: #f4f6fc;
-  background: #0b132b;
-  border: 1px solid rgba(110, 133, 181, 0.12);
+  color: var(--paper);
+  background: var(--navy-deep);
+  border: 1px solid var(--navy-deep);
   border-radius: 16px;
-  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.45);
+  box-shadow: 0 24px 80px var(--navy);
   animation: externalModalIn 220ms ease;
 }
 
@@ -72,7 +72,7 @@
 
 .external-links-subtitle {
   margin: 0 0 22px;
-  color: #aab5cc;
+  color: var(--muted);
   font-size: 14px;
   line-height: 1.5;
 }
@@ -88,7 +88,7 @@
   width: 34px;
   height: 34px;
   padding: 0;
-  color: #aab5cc;
+  color: var(--muted);
   background: transparent;
   border: 1px solid transparent;
   border-radius: 8px;
@@ -97,9 +97,9 @@
 }
 
 .external-links-close:hover {
-  color: var(--paper)fff;
-  background: #1a2540;
-  border-color: #35425f;
+  color: var(--paper);
+  background: var(--navy-deep);
+  border-color: var(--ink);
 }
 
 
@@ -116,10 +116,10 @@
   gap: 16px;
   min-width: 0;
   padding: 12px 15px;
-  color: #f4f6fc;
+  color: var(--paper);
   text-decoration: none;
-  background: #17223d;
-  border: 1px solid #35425f;
+  background: var(--navy);
+  border: 1px solid var(--ink);
   border-radius: 13px;
   transition: all 180ms ease;
 }
@@ -144,7 +144,7 @@
 
 .external-link-description {
   overflow: hidden;
-  color: #aab5cc;
+  color: var(--line);
   font-size: 12px;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -152,7 +152,7 @@
 
 .external-link-arrow {
   flex-shrink: 0;
-  color: #a6b9f5;
+  color: var(--cyan);
   transition: transform 180ms ease;
 }
 
