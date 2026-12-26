@@ -161,10 +161,11 @@
   span:nth-child(n+3) {    
     display: flex;
     justify-content: flex-end;
-    
+    gap: 10px;
+    align-items: center;
     svg {
-      width: 50px;
-      height: 50px;
+      width: 25px;
+      height: 25px;
     }
   }
 }
@@ -174,6 +175,9 @@
 
   span:nth-child(n+3) {
     svg {
+      color: var(--cyan);
+    }
+    p{
       color: var(--cyan);
     }
   }

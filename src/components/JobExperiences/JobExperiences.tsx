@@ -2,6 +2,7 @@
 import { experiencesList, stackList } from "../../data/cv";
 import type { ExperienceReview, ExperienceKey, Page, Experiences } from "../../utilities/types";
 import { PiDotsThreeBold } from "react-icons/pi";
+import { FaArrowAltCircleRight } from "react-icons/fa";
 import WebsiteButton from "../WebSiteButton/WebSiteButton";
 
 type JobExperiencesProps = {
@@ -11,11 +12,12 @@ type JobExperiencesProps = {
   recentLabel: string;
   previousLabel: string;
   highlightsLabel: string;
+  viewMoreDetailLabel: string;
 
   navigate: (page: Page, key: ExperienceKey) => void;
 };
 
-function JobExperiences({ careerLabel, experienceLabel, experiences, recentLabel, previousLabel, highlightsLabel, navigate }: JobExperiencesProps) {
+function JobExperiences({ careerLabel, experienceLabel, experiences, recentLabel, previousLabel, highlightsLabel, viewMoreDetailLabel, navigate }: JobExperiencesProps) {
   const experienceSelected = (key: ExperienceKey) => {
     navigate(`job-experience-${key}`, key);
   };
@@ -78,7 +80,7 @@ function JobExperiences({ careerLabel, experienceLabel, experiences, recentLabel
                   .slice(0, 5)
                   .join(" · ")} ...
               </p>
-              <span><PiDotsThreeBold /></span>
+              <span><p>{viewMoreDetailLabel}</p><FaArrowAltCircleRight /> </span>
             </article>
           );
         })}

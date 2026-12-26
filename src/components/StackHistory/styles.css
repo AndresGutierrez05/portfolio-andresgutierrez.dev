@@ -1,0 +1,30 @@
+.stacks { 
+    grid-template-columns: repeat(4, minmax(0, 1fr)); 
+     .period-pill{
+        color: var(--paper);
+    }
+}
+
+.advanced{
+    background-color: var(--navy-deep);
+}
+
+.middle{
+    background-color: var(--window-blue);
+}
+
+.basic{
+    background-color: var(--blue);
+}
+
+.currently{
+    background-color: var(--cyan);
+}
+
+@media (max-width: 1200px) {
+    .stacks { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (max-width: 500px) {
+    .stacks { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

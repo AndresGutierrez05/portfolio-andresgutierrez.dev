@@ -8,6 +8,7 @@ import EducationSection from '../../components/Education/Education';
 import ExternalLinksModal from '../../components/ExternalLinks/ExternalLinks';
 import { FaArrowCircleLeft, FaArrowCircleRight, FaArrowCircleUp } from "react-icons/fa";
 import LanguagesSection from '../../components/Languages/Languages';
+import StackHistory from '../StackHistory/StackHistory';
 
 function Main() {
     const [page, setPage] = useState<Page>('intro')
@@ -46,8 +47,10 @@ function Main() {
                 return 'experiences'
             case 'education':
                 return 'experiences'
-            case 'languages':
+            case 'stack-history':
                 return 'education'
+            case 'languages':
+                return 'stack-history'
             case 'intro':
             default:
                 return 'intro'
@@ -60,6 +63,8 @@ function Main() {
             case `job-experience-${jobSelectedKey}`:
                 return 'education'
             case 'education':
+                return 'stack-history'
+            case 'stack-history':
                 return 'languages'
             case 'languages':
                 return 'intro'
@@ -77,6 +82,8 @@ function Main() {
                 return t.scrollExperiencesLabel
             case 'education':
                 return t.scrollEducationLabel
+            case 'stack-history':
+                return t.scrollStackHistoryLabel
             case 'languages':
                 return t.scrollLanguagesLabel
             case 'intro':
@@ -93,6 +100,8 @@ function Main() {
                 return t.experienceDetailLabel
             case 'education':
                 return t.educationLabel
+            case 'stack-history':
+                return t.stackHistoryLabel
             case 'languages':
                 return t.LanguagesLabel
             case 'intro':
@@ -111,6 +120,7 @@ function Main() {
                     highlightsLabel={t.highlightsLabel}
                     previousLabel={t.previousLabel}
                     recentLabel={t.recentLabel}
+                    viewMoreDetailLabel={t.viewMoreDetailLabel}
                     navigate={navigate} />
             case `job-experience-${jobSelectedKey}`:
                 return <JobDetail
@@ -120,12 +130,31 @@ function Main() {
                     highlightsLabel={t.highlightsLabel}
                     jobKey={jobSelectedKey} />
             case 'education':
-                return <EducationSection coursesLabel={t.coursesLabel} degreesLabel={t.degreesLabel} educationLabel={t.educationTitleLabel} educationHistory={t.educationHistory} />
+                return <EducationSection 
+                    coursesLabel={t.coursesLabel} 
+                    degreesLabel={t.degreesLabel} 
+                    educationLabel={t.educationTitleLabel} 
+                    educationHistory={t.educationHistory} />
             case 'languages':
-                return <LanguagesSection languageTitleLabel={t.languageTitleLabel} languages={t.languages} />
+                return <LanguagesSection 
+                    languageTitleLabel={t.languageTitleLabel} 
+                    languages={t.languages} />
+            case 'stack-history':
+                return <StackHistory 
+                    advancedStacksLabel={t.advancedStacksLabel}
+                    middleStacksLabel={t.middleStacksLabel}
+                    basicStacksLabel={t.basicStacksLabel}
+                    currentlyStacksLabel={t.currentlyStacksLabel} 
+                    stackHistoryLabel={t.stackHistoryLabel} 
+                    monthsLabel={t.monthsLabel} 
+                    yearsLabel={t.yearsLabel} />
             case 'intro':
             default:
-                return <Intro helloLabel={t.helloLabel} intro={t.introLabel} roleLabel={t.roleLabel} languageTitleLabel={t.latestStacksLabel}/>
+                return <Intro 
+                    helloLabel={t.helloLabel} 
+                    intro={t.introLabel} 
+                    roleLabel={t.roleLabel} 
+                    languageTitleLabel={t.latestStacksLabel}/>
         }
     }
 
@@ -137,8 +166,10 @@ function Main() {
                 return '02.1'
             case 'education':
                 return '03'
-            case 'languages':
+            case 'stack-history':
                 return '04'
+            case 'languages':
+                return '05'
             case 'intro':
             default:
                 return '01'

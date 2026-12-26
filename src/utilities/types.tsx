@@ -2,7 +2,7 @@ import type { IconType } from 'react-icons';
 import { experiencesList } from '../data/cv';
 
 export type ExperiencePage = `job-experience-${typeof experiencesList[number]['key']}`
-export type Page = '' | 'experiences' | 'intro' | ExperiencePage | 'education' | 'languages'
+export type Page = '' | 'experiences' | 'intro' | ExperiencePage | 'education' | 'languages' | 'stack-history'
 export type Language = 'en' | 'es' | 'jp'
 export type ExperienceReview = {
     key: ExperienceKey;
@@ -36,7 +36,9 @@ export type Copy = {
     scrollExperiencesLabel: string;
     scrollEducationLabel: string;
     scrollLanguagesLabel: string;
+    scrollStackHistoryLabel: string;
     careerLabel: string;
+    viewMoreDetailLabel: string;
     educationTitleLabel: string;
     recentLabel: string;
     previousLabel: string;
@@ -53,12 +55,33 @@ export type Copy = {
     languages: Languages[];
     introScrollLabel: string;
     footerLabel: string;
+    advancedStacksLabel: string;
+    middleStacksLabel: string;
+    basicStacksLabel: string;
+    stackHistoryLabel: string;
+    currentlyStacksLabel: string;
+    monthsLabel: string;
+    yearsLabel: string;
 };
+
+export const CreateStack : Stack = {
+    id: 0,
+    value: '',
+    isJobExperience: true,
+    timeType: 0,
+    experienceDuration: 0,
+}
 
 export type Stack = {
     id: number;
     value: string;
+    experienceDuration: number;
+    timeType: DurationType;
+    isJobExperience: boolean;
 }
+
+type DurationType = 0 | 1
+//0 years 1 months
 
 export type Experiences = {
   globant: Experience;
