@@ -1,7 +1,6 @@
 
 import { experiencesList, stackList } from "../../data/cv";
 import type { ExperienceReview, ExperienceKey, Page, Experiences } from "../../utilities/types";
-import { PiDotsThreeBold } from "react-icons/pi";
 import { FaArrowAltCircleRight } from "react-icons/fa";
 import WebsiteButton from "../WebSiteButton/WebSiteButton";
 
